@@ -2,4 +2,4 @@
 
 ## Core OOP Concepts
 
-### [Classes and Objects]
+### [Classes and Objects](https://github.com/PakaCat97/2143-OOP/wiki/Classes-and-Objects)
