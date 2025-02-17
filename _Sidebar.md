@@ -2,4 +2,4 @@
 
 ## Core OOP Concepts
 
-### [TEST PAGE LINK](https://github.com/PakaCat97/2143-OOP/wiki/TEST-PAGE)
+### [Classes and Objects]
